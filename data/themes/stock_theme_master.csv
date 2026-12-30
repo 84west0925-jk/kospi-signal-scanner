@@ -323,6 +323,7 @@
 215200,메가스터디교육,KOSDAQ,기타·이벤트,교육/온라인 교육,,,,교육서비스,3,교육/온라인 교육 | 밸류업(25년 기업가치 제고계획 발표) | 코리아 밸류업 지수(Korea Value-up Index),밸류업(25년 기업가치 제고계획 발표) | 코리아 밸류업 지수(Korea Value-up Index),legacy_theme,높음
 461300,아이스크림미디어,KOSDAQ,기타·이벤트,교육/온라인 교육,,,,교육서비스,1,교육/온라인 교육,,legacy_theme,높음
 073110,엘엠에스,KOSDAQ,기타·이벤트,그래핀,메타버스(Metaverse),스마트폰,,디스플레이장비및부품,3,그래핀 | 메타버스(Metaverse) | 스마트폰,,legacy_theme,높음
+072770,멤레이비티,KOSDAQ,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
 030960,양지사,KOSDAQ,기타·이벤트,남북경협,,,,상업서비스와공급품,1,남북경협,,legacy_theme,높음
 330730,스톤브릿지벤처스,KOSDAQ,기타·이벤트,딥페이크(deepfake),창투사,,,창업투자,2,딥페이크(deepfake) | 창투사,,legacy_theme,높음
 066130,하츠,KOSDAQ,기타·이벤트,리모델링/인테리어,황사/미세먼지,,,가정용기기와용품,2,리모델링/인테리어 | 황사/미세먼지,,legacy_theme,높음
@@ -389,7 +390,6 @@
 027360,아주IB투자,KOSDAQ,기타·이벤트,야놀자(Yanolja),스페이스X(SpaceX),창투사,,창업투자,3,스페이스X(SpaceX) | 야놀자(Yanolja) | 창투사,,legacy_theme,높음
 040350,크레오에스지,KOSDAQ,기타·이벤트,업종:IT서비스,,,,IT서비스,0,,,industry_fallback,중간
 066410,버킷스튜디오,KOSDAQ,기타·이벤트,업종:IT서비스,,,,IT서비스,0,,,industry_fallback,중간
-072770,멤레이비티,KOSDAQ,기타·이벤트,업종:IT서비스,,,,IT서비스,0,,,industry_fallback,중간
 169330,엠브레인,KOSDAQ,기타·이벤트,업종:IT서비스,,,,IT서비스,0,,,industry_fallback,중간
 261520,이지스,KOSDAQ,기타·이벤트,업종:IT서비스,,,,IT서비스,0,,,industry_fallback,중간
 262840,아이퀘스트,KOSDAQ,기타·이벤트,업종:IT서비스,,,,IT서비스,0,,,industry_fallback,중간
@@ -489,6 +489,7 @@
 080720,부광유니파마,KOSDAQ,기타·이벤트,업종:제약,,,,제약,0,,,industry_fallback,중간
 109960,앱토크롬,KOSDAQ,기타·이벤트,업종:제약,,,,제약,0,,,industry_fallback,중간
 142760,모아라이프플러스,KOSDAQ,기타·이벤트,업종:제약,,,,제약,0,,,industry_fallback,중간
+183490,엔지켐생명과학,KOSDAQ,기타·이벤트,업종:제약,,,,제약,0,,,industry_fallback,중간
 187660,페니트리움바이오,KOSDAQ,기타·이벤트,업종:제약,,,,제약,0,,,industry_fallback,중간
 203400,에이비온,KOSDAQ,기타·이벤트,업종:제약,,,,제약,0,,,industry_fallback,중간
 244460,올리패스,KOSDAQ,기타·이벤트,업종:제약,,,,제약,0,,,industry_fallback,중간
@@ -535,6 +536,7 @@
 363250,진시스템,KOSDAQ,기타·이벤트,유전자 치료제/분석,,,,건강관리장비와용품,3,유전자 치료제/분석 | 코로나19(진단/치료제/백신 개발 등) | 코로나19(진단키트),코로나19(진단/치료제/백신 개발 등) | 코로나19(진단키트),legacy_theme,높음
 372320,큐로셀,KOSDAQ,기타·이벤트,유전자 치료제/분석,,,,생물공학,1,유전자 치료제/분석,,legacy_theme,높음
 389030,지니너스,KOSDAQ,기타·이벤트,유전자 치료제/분석,,,,생물공학,1,유전자 치료제/분석,,legacy_theme,높음
+461030,아이엠비디엑스,KOSDAQ,기타·이벤트,유전자 치료제/분석,,,,생명과학도구및서비스,1,유전자 치료제/분석,,legacy_theme,높음
 027830,대성창투,KOSDAQ,기타·이벤트,일자리(취업),두나무(Dunamu),창투사,블록체인,창업투자,5,두나무(Dunamu) | 메타버스(Metaverse) | 블록체인 | 일자리(취업) | 창투사,,legacy_theme,높음
 133750,메가엠디,KOSDAQ,기타·이벤트,일자리(취업),교육/온라인 교육,,,교육서비스,2,교육/온라인 교육 | 일자리(취업),,legacy_theme,높음
 143240,사람인,KOSDAQ,기타·이벤트,일자리(취업),,,,상업서비스와공급품,1,일자리(취업),,legacy_theme,높음
@@ -561,7 +563,6 @@
 038620,위즈코프,KOSDAQ,기타·이벤트,주유소,,,,운송인프라,1,주유소,,legacy_theme,높음
 038290,마크로젠,KOSDAQ,기타·이벤트,줄기세포,마이크로바이옴,원격진료/비대면진료(U-Healthcare),고령화 사회(노인복지),생명과학도구및서비스,6,고령화 사회(노인복지) | 마이크로바이옴 | 원격진료/비대면진료(U-Healthcare) | 유전자 치료제/분석 | 줄기세포 | 코로나19(진단/치료제/백신 개발 등),코로나19(진단/치료제/백신 개발 등),legacy_theme,높음
 065660,안트로젠,KOSDAQ,기타·이벤트,줄기세포,탈모 치료,,,제약,2,줄기세포 | 탈모 치료,,legacy_theme,높음
-086820,바이오솔루션,KOSDAQ,기타·이벤트,줄기세포,,,,생물공학,1,줄기세포,,legacy_theme,높음
 166480,코아스템켐온,KOSDAQ,기타·이벤트,줄기세포,,,,생물공학,1,줄기세포,,legacy_theme,높음
 191420,테고사이언스,KOSDAQ,기타·이벤트,줄기세포,,,,생물공학,1,줄기세포,,legacy_theme,높음
 304360,에스바이오메딕스,KOSDAQ,기타·이벤트,줄기세포,,,,생물공학,1,줄기세포,,legacy_theme,높음
@@ -661,6 +662,7 @@
 123420,위메이드플레이,KOSDAQ,디스플레이·전자부품,모바일게임(스마트폰),,,,게임엔터테인먼트,1,모바일게임(스마트폰),,legacy_theme,높음
 193250,링크드,KOSDAQ,디스플레이·전자부품,모바일게임(스마트폰),자동차부품,가상현실(VR),메타버스(Metaverse),핸드셋,5,가상현실(VR) | 메타버스(Metaverse) | 모바일게임(스마트폰) | 스마트폰 | 자동차부품,,legacy_theme,높음
 194480,데브시스터즈,KOSDAQ,디스플레이·전자부품,모바일게임(스마트폰),캐릭터상품,가상현실(VR),,게임엔터테인먼트,3,가상현실(VR) | 모바일게임(스마트폰) | 캐릭터상품,,legacy_theme,높음
+208640,썸에이지,KOSDAQ,디스플레이·전자부품,모바일게임(스마트폰),,,,게임엔터테인먼트,1,모바일게임(스마트폰),,legacy_theme,높음
 348030,모비릭스,KOSDAQ,디스플레이·전자부품,모바일게임(스마트폰),,,,게임엔터테인먼트,1,모바일게임(스마트폰),,legacy_theme,높음
 139670,키네마스터,KOSDAQ,디스플레이·전자부품,모바일솔루션(스마트폰),,,,소프트웨어,1,모바일솔루션(스마트폰),,legacy_theme,높음
 036030,케이티알파,KOSDAQ,디스플레이·전자부품,모바일콘텐츠(스마트폰/태블릿PC),,,,인터넷과카탈로그소매,1,모바일콘텐츠(스마트폰/태블릿PC),,legacy_theme,높음
@@ -694,7 +696,6 @@
 066430,아이로보틱스,KOSDAQ,로봇·자동화,로봇(산업용/협동로봇 등),,,,화학,1,로봇(산업용/협동로봇 등),,legacy_theme,높음
 101330,모베이스,KOSDAQ,로봇·자동화,로봇(산업용/협동로봇 등),자동차부품,갤럭시 부품주,스마트폰,자동차부품,4,갤럭시 부품주 | 로봇(산업용/협동로봇 등) | 스마트폰 | 자동차부품,,legacy_theme,높음
 138360,앤로보틱스,KOSDAQ,로봇·자동화,로봇(산업용/협동로봇 등),,,,기계,1,로봇(산업용/협동로봇 등),,legacy_theme,높음
-160190,하이젠알앤엠,KOSDAQ,로봇·자동화,로봇(산업용/협동로봇 등),전기차,,,기계,2,로봇(산업용/협동로봇 등) | 전기차,,legacy_theme,높음
 160980,싸이맥스,KOSDAQ,로봇·자동화,로봇(산업용/협동로봇 등),반도체 장비,,,반도체와반도체장비,2,로봇(산업용/협동로봇 등) | 반도체 장비,,legacy_theme,높음
 190510,나무가,KOSDAQ,로봇·자동화,로봇(산업용/협동로봇 등),증강현실(AR),가상현실(VR),카메라모듈/부품,핸드셋,6,가상현실(VR) | 갤럭시 부품주 | 로봇(산업용/협동로봇 등) | 스마트폰 | 증강현실(AR) | 카메라모듈/부품,,legacy_theme,높음
 290740,액트로,KOSDAQ,로봇·자동화,로봇(산업용/협동로봇 등),카메라모듈/부품,스마트폰,,핸드셋,3,로봇(산업용/협동로봇 등) | 스마트폰 | 카메라모듈/부품,,legacy_theme,높음
@@ -778,6 +779,7 @@
 439580,블루엠텍,KOSDAQ,바이오·헬스케어,비만치료제,원격진료/비대면진료(U-Healthcare),,,건강관리업체및서비스,2,비만치료제 | 원격진료/비대면진료(U-Healthcare),,legacy_theme,높음
 456160,지투지바이오,KOSDAQ,바이오·헬스케어,비만치료제,치매,,,제약,2,비만치료제 | 치매,,legacy_theme,높음
 068330,일신바이오,KOSDAQ,바이오·헬스케어,오가노이드,콜드체인(저온 유통),,,생명과학도구및서비스,2,오가노이드 | 콜드체인(저온 유통),,legacy_theme,높음
+086820,바이오솔루션,KOSDAQ,바이오·헬스케어,오가노이드,줄기세포,,,생물공학,2,오가노이드 | 줄기세포,,legacy_theme,높음
 217730,강스템바이오텍,KOSDAQ,바이오·헬스케어,오가노이드,화장품,제대혈,줄기세포,생물공학,7,오가노이드 | 제대혈 | 줄기세포 | 코로나19(진단/치료제/백신 개발 등) | 코로나19(치료제/백신 개발 등) | 탈모 치료 | 화장품,코로나19(진단/치료제/백신 개발 등) | 코로나19(치료제/백신 개발 등),legacy_theme,높음
 223250,드림씨아이에스,KOSDAQ,바이오·헬스케어,오가노이드,의료AI,,,제약,2,오가노이드 | 의료AI,,legacy_theme,높음
 246710,티앤알바이오팹,KOSDAQ,바이오·헬스케어,오가노이드,의료기기,3D 프린터,,생물공학,3,3D 프린터 | 오가노이드 | 의료기기,,legacy_theme,높음
@@ -814,6 +816,7 @@
 199550,레이저옵텍,KOSDAQ,바이오·헬스케어,의료기기,미용기기,,,건강관리장비와용품,2,미용기기 | 의료기기,,legacy_theme,높음
 205470,휴마시스,KOSDAQ,바이오·헬스케어,의료기기,,,,생명과학도구및서비스,3,의료기기 | 코로나19(진단/치료제/백신 개발 등) | 코로나19(진단키트),코로나19(진단/치료제/백신 개발 등) | 코로나19(진단키트),legacy_theme,높음
 214680,디알텍,KOSDAQ,바이오·헬스케어,의료기기,,,,건강관리장비와용품,1,의료기기,,legacy_theme,높음
+216080,제테마,KOSDAQ,바이오·헬스케어,의료기기,보톡스(보툴리눔톡신),미용기기,,건강관리장비와용품,3,미용기기 | 보톡스(보툴리눔톡신) | 의료기기,,legacy_theme,높음
 219750,한국비티비,KOSDAQ,바이오·헬스케어,의료기기,미용기기,,,건강관리장비와용품,2,미용기기 | 의료기기,,legacy_theme,높음
 225220,제놀루션,KOSDAQ,바이오·헬스케어,의료기기,유전자 치료제/분석,,,건강관리장비와용품,4,유전자 치료제/분석 | 의료기기 | 코로나19(진단/치료제/백신 개발 등) | 코로나19(진단키트),코로나19(진단/치료제/백신 개발 등) | 코로나19(진단키트),legacy_theme,높음
 226400,오스테오닉,KOSDAQ,바이오·헬스케어,의료기기,치아 치료(임플란트 등),,,건강관리장비와용품,2,의료기기 | 치아 치료(임플란트 등),,legacy_theme,높음
@@ -848,6 +851,7 @@
 053950,경남제약,KOSDAQ,바이오·헬스케어,제약업체,건강기능식품,,,제약,2,건강기능식품 | 제약업체,,legacy_theme,높음
 058820,CMG제약,KOSDAQ,바이오·헬스케어,제약업체,,,,제약,1,제약업체,,legacy_theme,높음
 066700,테라젠이텍스,KOSDAQ,바이오·헬스케어,제약업체,고령화 사회(노인복지),유전자 치료제/분석,,제약,3,고령화 사회(노인복지) | 유전자 치료제/분석 | 제약업체,,legacy_theme,높음
+067290,JW신약,KOSDAQ,바이오·헬스케어,제약업체,탈모 치료,,,제약,2,제약업체 | 탈모 치료,,legacy_theme,높음
 082800,비보존 제약,KOSDAQ,바이오·헬스케어,제약업체,,,,제약,1,제약업체,,legacy_theme,높음
 086450,DK센텔리안,KOSDAQ,바이오·헬스케어,제약업체,화장품,마스크,,제약,3,마스크 | 제약업체 | 화장품,,legacy_theme,높음
 102940,코오롱생명과학,KOSDAQ,바이오·헬스케어,제약업체,수자원(양적/질적 개선),유전자 치료제/분석,,제약,3,수자원(양적/질적 개선) | 유전자 치료제/분석 | 제약업체,,legacy_theme,높음
@@ -920,7 +924,6 @@
 348210,넥스틴,KOSDAQ,반도체·AI,HBM(고대역폭메모리),반도체 장비,,,반도체와반도체장비,3,HBM(고대역폭메모리) | 반도체 장비 | 코리아 밸류업 지수(Korea Value-up Index),코리아 밸류업 지수(Korea Value-up Index),legacy_theme,높음
 424980,마이크로투나노,KOSDAQ,반도체·AI,HBM(고대역폭메모리),반도체 재료/부품,,,반도체와반도체장비,2,HBM(고대역폭메모리) | 반도체 재료/부품,,legacy_theme,높음
 451220,아이엠티,KOSDAQ,반도체·AI,HBM(고대역폭메모리),반도체 장비,,,반도체와반도체장비,2,HBM(고대역폭메모리) | 반도체 장비,,legacy_theme,높음
-093520,매커스,KOSDAQ,반도체·AI,가상화폐(비트코인 등),드론(Drone),태양광에너지,시스템반도체,반도체와반도체장비,4,가상화폐(비트코인 등) | 드론(Drone) | 시스템반도체 | 태양광에너지,,legacy_theme,높음
 032580,피델릭스,KOSDAQ,반도체·AI,국내 상장 중국기업,스마트폰,,,반도체와반도체장비,2,국내 상장 중국기업 | 스마트폰,,legacy_theme,높음
 054940,엑사이엔씨,KOSDAQ,반도체·AI,그래핀,,,,반도체와반도체장비,1,그래핀,,legacy_theme,높음
 036200,유니셈,KOSDAQ,반도체·AI,냉각시스템(액침냉각 등),반도체 장비,,,반도체와반도체장비,2,냉각시스템(액침냉각 등) | 반도체 장비,,legacy_theme,높음
@@ -951,7 +954,7 @@
 323280,태성,KOSDAQ,반도체·AI,반도체 기판(FC-BGA/PCB/MLB 등),유리 기판,온디바이스 AI,전기차 화재 방지(배터리 열폭주 등),전자장비와기기,5,PCB(FPCB 등) | 반도체 기판(FC-BGA/PCB/MLB 등) | 온디바이스 AI | 유리 기판 | 전기차 화재 방지(배터리 열폭주 등),,legacy_theme,높음
 323350,다원넥스뷰,KOSDAQ,반도체·AI,반도체 기판(FC-BGA/PCB/MLB 등),반도체 장비,,,반도체와반도체장비,2,반도체 기판(FC-BGA/PCB/MLB 등) | 반도체 장비,,legacy_theme,높음
 420770,기가비스,KOSDAQ,반도체·AI,반도체 기판(FC-BGA/PCB/MLB 등),유리 기판,반도체 장비,,반도체와반도체장비,3,반도체 기판(FC-BGA/PCB/MLB 등) | 반도체 장비 | 유리 기판,,legacy_theme,높음
-0017J0,세미티에스,KOSDAQ,반도체·AI,반도체 장비,,,,반도체와반도체장비,1,반도체 장비,,legacy_theme,높음
+0017J0,세미티에스,KOSDAQ,반도체·AI,반도체 장비,,,,,1,반도체 장비,,legacy_theme,높음
 037350,성도이엔지,KOSDAQ,반도체·AI,반도체 장비,,,,건설,1,반도체 장비,,legacy_theme,높음
 041520,이엘씨,KOSDAQ,반도체·AI,반도체 장비,,,,반도체와반도체장비,1,반도체 장비,,legacy_theme,높음
 045300,성우테크론,KOSDAQ,반도체·AI,반도체 장비,PCB(FPCB 등),,,반도체와반도체장비,2,PCB(FPCB 등) | 반도체 장비,,legacy_theme,높음
@@ -988,7 +991,7 @@
 155650,와이엠씨,KOSDAQ,반도체·AI,반도체 재료/부품,OLED(유기 발광 다이오드),,,디스플레이장비및부품,2,OLED(유기 발광 다이오드) | 반도체 재료/부품,,legacy_theme,높음
 166090,하나머티리얼즈,KOSDAQ,반도체·AI,반도체 재료/부품,,,,반도체와반도체장비,1,반도체 재료/부품,,legacy_theme,높음
 219130,타이거일렉,KOSDAQ,반도체·AI,반도체 재료/부품,PCB(FPCB 등),,,반도체와반도체장비,2,PCB(FPCB 등) | 반도체 재료/부품,,legacy_theme,높음
-252990,샘씨엔에스,KOSDAQ,반도체·AI,반도체 재료/부품,,,,반도체와반도체장비,1,반도체 재료/부품,,legacy_theme,높음
+252990,샘씨엔에스,KOSDAQ,반도체·AI,반도체 재료/부품,,,,,1,반도체 재료/부품,,legacy_theme,높음
 311320,지오엘리먼트,KOSDAQ,반도체·AI,반도체 재료/부품,,,,반도체와반도체장비,1,반도체 재료/부품,,legacy_theme,높음
 345290,영광와이케이엠씨,KOSDAQ,반도체·AI,반도체 재료/부품,,,,반도체와반도체장비,2,2026 하반기 신규상장 | 반도체 재료/부품,2026 하반기 신규상장,legacy_theme,높음
 388210,씨엠티엑스,KOSDAQ,반도체·AI,반도체 재료/부품,,,,반도체와반도체장비,1,반도체 재료/부품,,legacy_theme,높음
@@ -1029,7 +1032,7 @@
 0155E0,해치텍,KOSDAQ,반도체·AI,시스템반도체,,,,반도체와반도체장비,2,2026 하반기 신규상장 | 시스템반도체,2026 하반기 신규상장,legacy_theme,높음
 033170,시그네틱스,KOSDAQ,반도체·AI,시스템반도체,DMZ 평화공원,,,반도체와반도체장비,2,DMZ 평화공원 | 시스템반도체,,legacy_theme,높음
 036540,SFA반도체,KOSDAQ,반도체·AI,시스템반도체,반도체 장비,,,반도체와반도체장비,2,반도체 장비 | 시스템반도체,,legacy_theme,높음
-067310,하나마이크론,KOSDAQ,반도체·AI,시스템반도체,반도체 재료/부품,반도체 장비,,,4,반도체 장비 | 반도체 재료/부품 | 밸류업(25년 기업가치 제고계획 발표) | 시스템반도체,밸류업(25년 기업가치 제고계획 발표),legacy_theme,높음
+067310,하나마이크론,KOSDAQ,반도체·AI,시스템반도체,반도체 재료/부품,반도체 장비,,반도체와반도체장비,4,반도체 장비 | 반도체 재료/부품 | 밸류업(25년 기업가치 제고계획 발표) | 시스템반도체,밸류업(25년 기업가치 제고계획 발표),legacy_theme,높음
 101490,에스앤에스텍,KOSDAQ,반도체·AI,시스템반도체,반도체 재료/부품,日 수출 규제(국산화 등),,반도체와반도체장비,3,日 수출 규제(국산화 등) | 반도체 재료/부품 | 시스템반도체,,legacy_theme,높음
 117670,알파칩스,KOSDAQ,반도체·AI,시스템반도체,,,,반도체와반도체장비,1,시스템반도체,,legacy_theme,높음
 123860,아나패스,KOSDAQ,반도체·AI,시스템반도체,,,,디스플레이장비및부품,1,시스템반도체,,legacy_theme,높음
@@ -1092,7 +1095,7 @@
 419540,비스토스,KOSDAQ,반도체·AI,의료AI,의료기기,,,건강관리장비와용품,2,의료AI | 의료기기,,legacy_theme,높음
 458870,씨어스,KOSDAQ,반도체·AI,의료AI,의료기기,원격진료/비대면진료(U-Healthcare),,건강관리기술,3,원격진료/비대면진료(U-Healthcare) | 의료AI | 의료기기,,legacy_theme,높음
 038880,아이에이,KOSDAQ,반도체·AI,전력반도체,데이터센터,자율주행차,시스템반도체,자동차부품,7,데이터센터 | 수소에너지(수소차/연료전지 등) | 스마트카(SMART CAR) | 시스템반도체 | 자율주행차 | 전기차 | 전력반도체,,legacy_theme,높음
-039440,에스티아이,KOSDAQ,반도체·AI,전력반도체,HBM(고대역폭메모리),반도체 장비,3D 프린터,,4,3D 프린터 | HBM(고대역폭메모리) | 반도체 장비 | 전력반도체,,legacy_theme,높음
+039440,에스티아이,KOSDAQ,반도체·AI,전력반도체,HBM(고대역폭메모리),반도체 장비,3D 프린터,반도체와반도체장비,4,3D 프린터 | HBM(고대역폭메모리) | 반도체 장비 | 전력반도체,,legacy_theme,높음
 061970,LB세미콘,KOSDAQ,반도체·AI,전력반도체,시스템반도체,,,반도체와반도체장비,2,시스템반도체 | 전력반도체,,legacy_theme,높음
 095610,테스,KOSDAQ,반도체·AI,전력반도체,반도체 장비,,,반도체와반도체장비,2,반도체 장비 | 전력반도체,,legacy_theme,높음
 096690,에이루트,KOSDAQ,반도체·AI,전력반도체,전력설비,,,컴퓨터와주변기기,2,전력반도체 | 전력설비,,legacy_theme,높음
@@ -1637,6 +1640,7 @@
 042600,새로닉스,KOSDAQ,친환경·신재생,태양광에너지,2차전지,,,전자제품,2,2차전지 | 태양광에너지,,legacy_theme,높음
 060900,에이전트AI,KOSDAQ,친환경·신재생,태양광에너지,,,,에너지장비및서비스,1,태양광에너지,,legacy_theme,높음
 083310,엘오티베큠,KOSDAQ,친환경·신재생,태양광에너지,OLED(유기 발광 다이오드),반도체 장비,,반도체와반도체장비,3,OLED(유기 발광 다이오드) | 반도체 장비 | 태양광에너지,,legacy_theme,높음
+093520,매커스,KOSDAQ,친환경·신재생,태양광에너지,시스템반도체,,,반도체와반도체장비,2,시스템반도체 | 태양광에너지,,legacy_theme,높음
 095910,에스에너지,KOSDAQ,친환경·신재생,태양광에너지,수소에너지(수소차/연료전지 등),,,에너지장비및서비스,2,수소에너지(수소차/연료전지 등) | 태양광에너지,,legacy_theme,높음
 099220,SDN,KOSDAQ,친환경·신재생,태양광에너지,,,,에너지장비및서비스,1,태양광에너지,,legacy_theme,높음
 104040,디에스엠,KOSDAQ,친환경·신재생,태양광에너지,자동차부품,,,자동차부품,2,자동차부품 | 태양광에너지,,legacy_theme,높음
@@ -1800,7 +1804,7 @@
 088800,에이스테크,KOSDAQ,통신·네트워크,통신장비,5G(5세대 이동통신),자율주행차,방위산업/전쟁 및 테러,통신장비,4,5G(5세대 이동통신) | 방위산업/전쟁 및 테러 | 자율주행차 | 통신장비,,legacy_theme,높음
 095270,웨이브일렉트로,KOSDAQ,통신·네트워크,통신장비,5G(5세대 이동통신),방위산업/전쟁 및 테러,,우주항공과국방,3,5G(5세대 이동통신) | 방위산업/전쟁 및 테러 | 통신장비,,legacy_theme,높음
 138080,오이솔루션,KOSDAQ,통신·네트워크,통신장비,5G(5세대 이동통신),,,통신장비,2,5G(5세대 이동통신) | 통신장비,,legacy_theme,높음
-148250,스퀘어텍,KOSDAQ,통신·네트워크,통신장비,페라이트,,,,2,통신장비 | 페라이트,,legacy_theme,높음
+148250,스퀘어텍,KOSDAQ,통신·네트워크,통신장비,페라이트,,,전자장비와기기,2,통신장비 | 페라이트,,legacy_theme,높음
 192410,오늘이엔엠,KOSDAQ,통신·네트워크,통신장비,5G(5세대 이동통신),로봇(산업용/협동로봇 등),전후 재건(우크라/중동 전쟁 등),통신장비,4,5G(5세대 이동통신) | 로봇(산업용/협동로봇 등) | 전후 재건(우크라/중동 전쟁 등) | 통신장비,,legacy_theme,높음
 200230,텔콘RF제약,KOSDAQ,통신·네트워크,통신장비,제약업체,,,제약,2,제약업체 | 통신장비,,legacy_theme,높음
 215790,이노인스트루먼트,KOSDAQ,통신·네트워크,통신장비,5G(5세대 이동통신),전후 재건(우크라/중동 전쟁 등),,통신장비,3,5G(5세대 이동통신) | 전후 재건(우크라/중동 전쟁 등) | 통신장비,,legacy_theme,높음
@@ -2014,7 +2018,6 @@
 071055,한국금융지주우,KOSPI,금융,증권,STO(토큰증권 발행),인터넷은행,카카오뱅크(kakao BANK),증권,7,STO(토큰증권 발행) | 밸류업(25년 기업가치 제고계획 발표) | 인터넷은행 | 증권 | 지주사 | 카카오뱅크(kakao BANK) | 코리아 밸류업 지수(Korea Value-up Index),밸류업(25년 기업가치 제고계획 발표) | 코리아 밸류업 지수(Korea Value-up Index),legacy_theme_inherited,중간
 026890,스틱인베스트먼트,KOSPI,금융,창투사,,,,창업투자,1,창투사,,legacy_theme,높음
 071950,코아스,KOSPI,기타·이벤트,DMZ 평화공원,,,,가구,1,DMZ 평화공원,,legacy_theme,높음
-402340,SK스퀘어,KOSPI,기타·이벤트,S7(삼성전자/SK하이닉스 등),모바일콘텐츠(스마트폰/태블릿PC),지주사,,,5,S7(삼성전자/SK하이닉스 등) | 모바일콘텐츠(스마트폰/태블릿PC) | 밸류업(24년 기업가치 제고계획 발표) | 밸류업(25년 기업가치 제고계획 발표) | 지주사,밸류업(24년 기업가치 제고계획 발표) | 밸류업(25년 기업가치 제고계획 발표),legacy_theme,높음
 267850,아시아나IDT,KOSPI,기타·이벤트,SI(시스템통합),,,,IT서비스,1,SI(시스템통합),,legacy_theme,높음
 101140,인바이오젠,KOSPI,기타·이벤트,가상화폐(비트코인 등),키오스크(KIOSK),,,전자장비와기기,5,가상화폐(비트코인 등) | 코로나19(진단/치료제/백신 개발 등) | 코로나19(진단키트) | 코로나19(치료제/백신 개발 등) | 키오스크(KIOSK),코로나19(진단/치료제/백신 개발 등) | 코로나19(진단키트) | 코로나19(치료제/백신 개발 등),legacy_theme,높음
 071320,지역난방공사,KOSPI,기타·이벤트,겨울,LNG(액화천연가스),,,복합유틸리티,3,LNG(액화천연가스) | 겨울 | 밸류업(24년 기업가치 제고계획 발표),밸류업(24년 기업가치 제고계획 발표),legacy_theme,높음
@@ -2027,22 +2030,23 @@
 025890,한국주강,KOSPI,기타·이벤트,공작기계,,,,기계,1,공작기계,,legacy_theme,높음
 095720,웅진씽크빅,KOSPI,기타·이벤트,교육/온라인 교육,엔젤산업,,,교육서비스,3,교육/온라인 교육 | 엔젤산업 | 출산장려정책,출산장려정책,legacy_theme,높음
 100220,비상교육,KOSPI,기타·이벤트,교육/온라인 교육,,,,교육서비스,1,교육/온라인 교육,,legacy_theme,높음
-0051A0,KoAct 브로드컴밸류체인액티브,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
-0153K0,KODEX 주주환원고배당주,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
-0190G0,KODEX 반도체타겟위클리커버드콜,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
-0192S0,SOL 코스피200채권혼합50,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
-225800,KIWOOM 미국달러선물레버리지,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
-253290,RISE 헬스케어채권혼합,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
-266370,KODEX IT,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
-304660,KODEX 미국30년국채울트라선물(H),KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
-354240,RISE 미국고정배당우선증권,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
-399110,SOL 미국S&P500ESG,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
-433250,UNICORN R&D 액티브,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
-438740,MIDAS 중소형액티브,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
-458760,TIGER 미국배당다우존스타겟커버드콜2호,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
-469170,ACE 포스코그룹포커스,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
-485690,RISE 미국AI밸류체인TOP3Plus,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
-490600,RISE 미국배당100데일리고정커버드콜,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
+0177A0,WON 두산그룹포커스,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
+0190Y0,TIGER 구글밸류체인,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
+114260,KODEX 국고채3년,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
+133690,TIGER 미국나스닥100,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
+251600,PLUS 고배당주채권혼합,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
+261060,TIGER 코스닥150IT,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
+309230,ACE 미국WideMoat동일가중,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
+368590,RISE 미국나스닥100,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
+414780,TIGER 차이나과창판STAR50(합성),KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
+441680,TIGER 미국나스닥100커버드콜(합성),KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
+453640,KODEX 미국S&P500헬스케어,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
+461340,HANARO 글로벌생성형AI액티브,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
+464470,PLUS 미국채30년액티브,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
+466930,SOL 자동차TOP3플러스,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
+473330,SOL 미국30년국채커버드콜(합성),KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
+483330,ACE 마이크로소프트밸류체인액티브,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
+495940,RISE 미국AI테크액티브,KOSPI,기타·이벤트,기타/미분류,,,,,0,,,unclassified,낮음
 017800,현대엘리베이터,KOSPI,기타·이벤트,남북경협,,,,기계,3,남북경협 | 밸류업(24년 기업가치 제고계획 발표) | 코리아 밸류업 지수(Korea Value-up Index),밸류업(24년 기업가치 제고계획 발표) | 코리아 밸류업 지수(Korea Value-up Index),legacy_theme,높음
 002020,코오롱,KOSPI,기타·이벤트,두나무(Dunamu),지주사,,,복합기업,2,두나무(Dunamu) | 지주사,,legacy_theme,높음
 002025,코오롱우,KOSPI,기타·이벤트,두나무(Dunamu),지주사,,,복합기업,2,두나무(Dunamu) | 지주사,,legacy_theme_inherited,중간
@@ -2161,6 +2165,7 @@
 0049K0,ACE 미국배당퀄리티채권혼합50,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0049M0,ACE 미국배당퀄리티+커버드콜액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0050E0,PLUS 미국AI에이전트,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
+0051A0,KoAct 브로드컴밸류체인액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0051G0,SOL 미국원자력SMR,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0052D0,TIGER 코리아배당다우존스,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0052S0,1Q 미국S&P500미국채혼합50액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -2276,6 +2281,7 @@
 0151P0,RISE 코리아전략산업액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0151S0,KODEX 미국AI반도체TOP3플러스,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0152E0,SOL 배당성향탑픽액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
+0153K0,KODEX 주주환원고배당주,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0153X0,PLUS 미국고배당주액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0154F0,WON 초대형IB&금융지주,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0154H0,KoAct 차이나바이오헬스케어액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -2301,7 +2307,6 @@
 0174R0,KIWOOM 미국성장다우존스,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0176E0,RISE 미국AI전력인프라액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0176P0,FOCUS AI반도체위클리고정커버드콜,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
-0177A0,WON 두산그룹포커스,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0177N0,KODEX 삼성전자SK하이닉스채권혼합50,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0177R0,TIGER 반도체TOP10커버드콜액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0177X0,ACE K휴머노이드로봇산업TOP2+,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -2323,14 +2328,15 @@
 0189B0,TIGER 은액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0189Z0,DAISHIN 금융&지주고배당,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0190C0,RISE 현대차고정피지컬AI,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
+0190G0,KODEX 반도체타겟위클리커버드콜,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0190M0,KIWOOM 미국AI테크하이베타,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
-0190Y0,TIGER 구글밸류체인,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0191B0,MIDAS 코스닥액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0191M0,마이티 5월만기자동연장특수채(AAA)액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0191S0,IBK 코스닥150,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0191W0,HANARO 중기종합채권(A-이상)액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0192L0,RISE SK하이닉스단일종목레버리지,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0192M0,RISE 삼성전자단일종목레버리지,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
+0192S0,SOL 코스피200채권혼합50,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0192T0,SOL 코스닥TOP10,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0192Z0,TIGER 중기종합채권(A-이상)액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 0193G0,KoAct 코스피액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -2474,7 +2480,6 @@
 108450,ACE 삼성그룹섹터가중,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 108590,SKY 200,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 114100,RISE 국고채3년,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
-114260,KODEX 국고채3년,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 114460,ACE 국고채3년,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 114470,KIWOOM 국고채3년,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 114800,KODEX 인버스,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -2492,7 +2497,6 @@
 130730,KIWOOM 단기자금,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 131890,ACE 삼성그룹동일가중,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 132030,KODEX 골드선물(H),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
-133690,TIGER 미국나스닥100,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 136340,RISE 중기우량회사채,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 137610,TIGER 농산물선물Enhanced(H),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 138230,KIWOOM 미국달러선물,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -2585,6 +2589,7 @@
 225050,TIGER 유로스탁스레버리지(합성 H),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 225060,TIGER 이머징마켓MSCI레버리지(합성 H),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 225130,ACE 골드선물 레버리지(합성 H),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
+225800,KIWOOM 미국달러선물레버리지,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 226380,ACE Fn성장소비주도주,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 226490,KODEX 코스피,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 226980,KODEX 200 중소형,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -2628,7 +2633,6 @@
 251340,KODEX 코스닥150선물인버스,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 251350,KODEX MSCI선진국,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 251590,PLUS 고배당저변동50,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
-251600,PLUS 고배당주채권혼합,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 252000,TIGER 200동일가중,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 252400,RISE 200선물레버리지,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 252410,RISE 200선물인버스,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -2642,10 +2646,10 @@
 253240,KIWOOM 200선물인버스,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 253250,KIWOOM 200선물레버리지,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 253280,RISE 헬스케어,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
+253290,RISE 헬스케어채권혼합,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 256440,ACE MSCI인도네시아(합성),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 256450,PLUS 심천차이넥스트(합성),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 256750,KODEX 차이나심천ChiNext(합성),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
-261060,TIGER 코스닥150IT,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 261070,TIGER 코스닥150바이오테크,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 261110,TIGER 미국달러선물레버리지,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 261120,TIGER 미국달러선물인버스2X,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -2658,6 +2662,7 @@
 265690,ACE 러시아MSCI(합성),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 266160,RISE 고배당,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 266360,KODEX K콘텐츠,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
+266370,KODEX IT,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 266390,KODEX 경기소비재,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 266410,KODEX 필수소비재,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 266420,KODEX 헬스케어,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -2741,6 +2746,7 @@
 301400,PLUS 코스닥150,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 302190,TIGER 중장기국채,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 302450,RISE 코스피,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
+304660,KODEX 미국30년국채울트라선물(H),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 304670,KODEX 미국30년국채울트라선물인버스(H),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 304760,HANARO KRX300,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 304770,HANARO 코스닥150,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -2756,7 +2762,6 @@
 307510,TIGER 의료기기,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 307520,TIGER 지주회사,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 308620,KODEX 미국10년국채선물,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
-309230,ACE 미국WideMoat동일가중,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 310080,RISE 중국MSCI China(H),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 310960,TIGER 200TR,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 310970,TIGER MSCI Korea TR,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -2790,6 +2795,7 @@
 337140,KODEX 코스피대형주,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 337150,KODEX 200exTOP,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 337160,KODEX 200ESG,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
+354240,RISE 미국고정배당우선증권,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 354350,HANARO 글로벌럭셔리S&P(합성),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 354500,ACE 코스닥150,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 356540,ACE 종합채권(AA-이상)액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -2816,7 +2822,6 @@
 367760,RISE 네트워크인프라,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 367770,RISE 수소경제테마,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 368190,HANARO Fn K-뉴딜디지털플러스,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
-368590,RISE 미국나스닥100,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 368680,KODEX K-뉴딜디지털플러스,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 371150,RISE 차이나항셍테크,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 371160,TIGER 차이나항셍테크,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -2870,6 +2875,7 @@
 396500,TIGER 반도체TOP10,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 396510,TIGER 차이나클린에너지SOLACTIVE,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 396520,TIGER 차이나반도체FACTSET,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
+399110,SOL 미국S&P500ESG,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 399580,RISE 글로벌클린에너지,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 400570,KODEX 유럽탄소배출권선물ICE(H),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 400580,SOL 유럽탄소배출권선물S&P(H),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -2902,7 +2908,6 @@
 413220,SOL 차이나태양광CSI(합성),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 413930,WON AI ESG액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 414270,ACE 글로벌자율주행액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
-414780,TIGER 차이나과창판STAR50(합성),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 415340,KODEX 차이나과창판STAR50(합성),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 415760,SOL 차이나육성산업액티브(합성),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 415920,PLUS 글로벌희토류&전략자원생산기업,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -2934,6 +2939,7 @@
 432600,RISE 국채선물3년,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 432840,HANARO 미국S&P500,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 433220,에셋플러스 글로벌대장장이액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
+433250,UNICORN R&D 액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 433330,SOL 미국S&P500,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 433500,ACE 원자력TOP10,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 433880,PLUS TDF2060액티브 적격,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -2958,6 +2964,7 @@
 438330,TIGER 우량회사채액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 438560,SOL 국고채3년,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 438570,SOL 국고채10년,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
+438740,MIDAS 중소형액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 438900,HANARO Fn K-푸드,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 439860,KODEX ESG종합채권(A-이상)액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 439870,KODEX 국고채30년액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -2967,7 +2974,6 @@
 440910,WON 미국우주항공방산,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 441540,HANARO Fn조선해운,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 441640,KODEX 미국배당커버드콜액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
-441680,TIGER 미국나스닥100커버드콜(합성),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 441800,TIME Korea플러스배당액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 442090,에셋플러스 코리아대장장이액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 442260,마이티 다이나믹퀀트액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -3024,7 +3030,6 @@
 453080,KIWOOM 미국나스닥100(H),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 453330,RISE 미국S&P500(H),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 453630,KODEX 미국S&P500필수소비재,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
-453640,KODEX 미국S&P500헬스케어,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 453650,KODEX 미국S&P500금융,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 453660,KODEX 미국S&P500경기소비재,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 453810,KODEX 인도Nifty50,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -3057,6 +3062,7 @@
 458260,TIGER 미국투자등급회사채액티브(H),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 458730,TIGER 미국배당다우존스,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 458750,TIGER 미국배당다우존스타겟커버드콜1호,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
+458760,TIGER 미국배당다우존스타겟커버드콜2호,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 459560,KODEX 테슬라밸류체인FactSet,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 459580,KODEX CD금리액티브(합성),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 459750,RISE 글로벌주식분산액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -3064,7 +3070,6 @@
 460270,KIWOOM 미국달러SOFR금리액티브(합성),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 460660,RISE 미국S&P배당킹,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 460960,ACE 글로벌인컴TOP10,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
-461340,HANARO 글로벌생성형AI액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 461450,KODEX 코스닥글로벌,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 461460,PLUS 국고채10년액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 461490,RISE 글로벌자산배분액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -3086,7 +3091,6 @@
 463680,KODEX 미국S&P500테크놀로지,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 463690,KODEX 미국S&P500커뮤니케이션,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 464310,TIGER 글로벌AI&로보틱스 INDXX,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
-464470,PLUS 미국채30년액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 464600,SOL 자동차소부장Fn,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 464610,SOL 의료기기소부장Fn,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 464920,PLUS 일본반도체소부장,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -3099,7 +3103,6 @@
 465670,TIGER 미국캐시카우100,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 466810,BNK 2차전지양극재,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 466920,SOL 조선TOP3플러스,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
-466930,SOL 자동차TOP3플러스,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 466940,TIGER 은행고배당플러스TOP10,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 466950,TIGER 글로벌AI액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 468370,KODEX iShares미국인플레이션국채액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -3110,6 +3113,7 @@
 469070,RISE AI&로봇,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 469150,ACE AI반도체TOP3+,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 469160,ACE 일본반도체,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
+469170,ACE 포스코그룹포커스,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 469530,RISE 미국달러선물인버스,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 469790,KIWOOM 코리아테크TOP10,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 469830,SOL 초단기채권액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -3128,7 +3132,6 @@
 472840,IBK 200,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 472870,RISE 미국30년국채엔화노출(합성 H),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 472920,HK 종합채권(AA-이상)액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
-473330,SOL 미국30년국채커버드콜(합성),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 473440,ACE 11월만기자동연장회사채AA-이상액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 473460,KODEX 미국서학개미,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 473490,KIWOOM 글로벌AI반도체,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -3191,13 +3194,13 @@
 483280,KODEX 미국AI테크TOP10타겟커버드콜,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 483290,KODEX 미국배당다우존스타겟커버드콜,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 483320,ACE 엔비디아밸류체인액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
-483330,ACE 마이크로소프트밸류체인액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 483340,ACE 구글밸류체인액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 483570,KCGI 미국S&P500 TOP10,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 484790,KODEX 미국30년국채액티브(H),KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 484880,SOL 금융지주플러스고배당,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 484890,SOL 머니마켓액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 485540,KODEX 미국AI테크TOP10,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
+485690,RISE 미국AI밸류체인TOP3Plus,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 485810,TIME 글로벌바이오액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 486240,DAISHIN AI반도체&인프라액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 486290,TIGER 미국나스닥100타겟데일리커버드콜,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -3227,6 +3230,7 @@
 490480,SOL K방산,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 490490,SOL 미국배당미국채혼합50,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 490590,RISE 미국AI밸류체인데일리고정커버드콜,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
+490600,RISE 미국배당100데일리고정커버드콜,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 491010,TIGER 글로벌AI전력인프라액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 491090,KODEX 미국테크TOP3플러스,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 491220,PLUS 200TR,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -3261,7 +3265,6 @@
 495550,SOL 코리아밸류업TR,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 495750,HANARO 코리아밸류업,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 495850,KODEX 코리아밸류업,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
-495940,RISE 미국AI테크액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 496020,WON 전단채플러스액티브,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 496080,TIGER 코리아밸류업,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
 496090,KIWOOM 코리아밸류업,KOSPI,기타·이벤트,업종:기타,,,,기타,0,,,industry_fallback,중간
@@ -3437,6 +3440,7 @@
 042700,한미반도체,KOSPI,반도체·AI,HBM(고대역폭메모리),시스템반도체,반도체 장비,전자파,반도체와반도체장비,7,HBM(고대역폭메모리) | 반도체 장비 | 밸류업(25년 기업가치 제고계획 발표) | 스페이스X(SpaceX) | 시스템반도체 | 전자파 | 코리아 밸류업 지수(Korea Value-up Index),밸류업(25년 기업가치 제고계획 발표) | 코리아 밸류업 지수(Korea Value-up Index),legacy_theme,높음
 281820,케이씨텍,KOSPI,반도체·AI,HBM(고대역폭메모리),반도체 재료/부품,반도체 장비,,반도체와반도체장비,3,HBM(고대역폭메모리) | 반도체 장비 | 반도체 재료/부품,,legacy_theme,높음
 005935,삼성전자우,KOSPI,반도체·AI,S7(삼성전자/SK하이닉스 등),,,,반도체와반도체장비,1,S7(삼성전자/SK하이닉스 등),,legacy_theme,높음
+402340,SK스퀘어,KOSPI,반도체·AI,S7(삼성전자/SK하이닉스 등),모바일콘텐츠(스마트폰/태블릿PC),지주사,,반도체와반도체장비,5,S7(삼성전자/SK하이닉스 등) | 모바일콘텐츠(스마트폰/태블릿PC) | 밸류업(24년 기업가치 제고계획 발표) | 밸류업(25년 기업가치 제고계획 발표) | 지주사,밸류업(24년 기업가치 제고계획 발표) | 밸류업(25년 기업가치 제고계획 발표),legacy_theme,높음
 010950,S-Oil,KOSPI,반도체·AI,냉각시스템(액침냉각 등),정유,윤활유,LPG(액화석유가스),석유와가스,7,LPG(액화석유가스) | 냉각시스템(액침냉각 등) | 밸류업(25년 기업가치 제고계획 발표) | 윤활유 | 정유 | 주유소 | 환율하락 수혜,밸류업(25년 기업가치 제고계획 발표) | 환율하락 수혜,legacy_theme,높음
 010955,S-Oil우,KOSPI,반도체·AI,냉각시스템(액침냉각 등),정유,윤활유,LPG(액화석유가스),석유와가스,7,LPG(액화석유가스) | 냉각시스템(액침냉각 등) | 밸류업(25년 기업가치 제고계획 발표) | 윤활유 | 정유 | 주유소 | 환율하락 수혜,밸류업(25년 기업가치 제고계획 발표) | 환율하락 수혜,legacy_theme_inherited,중간
 012450,한화에어로스페이스,KOSPI,반도체·AI,냉각시스템(액침냉각 등),항공기부품,드론(Drone),우주항공산업(누리호/인공위성 등),우주항공과국방,8,냉각시스템(액침냉각 등) | 드론(Drone) | 방위산업/전쟁 및 테러 | 밸류업(25년 기업가치 제고계획 발표) | 우주항공산업(누리호/인공위성 등) | 지능형로봇/인공지능(AI) | 코리아 밸류업 지수(Korea Value-up Index) | 항공기부품,밸류업(25년 기업가치 제고계획 발표) | 코리아 밸류업 지수(Korea Value-up Index),legacy_theme,높음
@@ -3936,7 +3940,7 @@
 079430,현대리바트,KOSPI,통신·네트워크,스마트홈(홈네트워크),리모델링/인테리어,,,가구,2,리모델링/인테리어 | 스마트홈(홈네트워크),,legacy_theme,높음
 009580,무림P&P,KOSPI,통신·네트워크,양자암호/양자컴퓨팅,조림사업,제지,,종이와목재,3,양자암호/양자컴퓨팅 | 제지 | 조림사업,,legacy_theme,높음
 017670,SK텔레콤,KOSPI,통신·네트워크,양자암호/양자컴퓨팅,데이터센터,클라우드 컴퓨팅,5G(5세대 이동통신),무선통신서비스,11,5G(5세대 이동통신) | UAM(도심항공모빌리티) | 데이터센터 | 밸류업(24년 기업가치 제고계획 발표) | 블록체인 | 스마트홈(홈네트워크) | 양자암호/양자컴퓨팅 | 자율주행차 | 코리아 밸류업 지수(Korea Value-up Index) | 클라우드 컴퓨팅 | 통신,밸류업(24년 기업가치 제고계획 발표) | 코리아 밸류업 지수(Korea Value-up Index),legacy_theme,높음
-030200,KT,KOSPI,통신·네트워크,양자암호/양자컴퓨팅,인터넷은행,드론(Drone),핀테크(FinTech),다각화된통신서비스,17,5G(5세대 이동통신) | UAM(도심항공모빌리티) | 데이터센터 | 드론(Drone) | 메타버스(Metaverse) | 모바일콘텐츠(스마트폰/태블릿PC) | 밸류업(24년 기업가치 제고계획 발표) | 밸류업(25년 기업가치 제고계획 발표) | 블록체인 | 스마트홈(홈네트워크) | 양자암호/양자컴퓨팅 | 인터넷은행 | 자율주행차 | 코리아 밸류업 지수(Korea Value-up Index) | 클라우드 컴퓨팅 | 통신 | 핀테크(FinTech),밸류업(24년 기업가치 제고계획 발표) | 밸류업(25년 기업가치 제고계획 발표) | 코리아 밸류업 지수(Korea Value-up Index),legacy_theme,높음
+030200,KT,KOSPI,통신·네트워크,양자암호/양자컴퓨팅,드론(Drone),인터넷은행,핀테크(FinTech),다각화된통신서비스,17,5G(5세대 이동통신) | UAM(도심항공모빌리티) | 데이터센터 | 드론(Drone) | 메타버스(Metaverse) | 모바일콘텐츠(스마트폰/태블릿PC) | 밸류업(24년 기업가치 제고계획 발표) | 밸류업(25년 기업가치 제고계획 발표) | 블록체인 | 스마트홈(홈네트워크) | 양자암호/양자컴퓨팅 | 인터넷은행 | 자율주행차 | 코리아 밸류업 지수(Korea Value-up Index) | 클라우드 컴퓨팅 | 통신 | 핀테크(FinTech),밸류업(24년 기업가치 제고계획 발표) | 밸류업(25년 기업가치 제고계획 발표) | 코리아 밸류업 지수(Korea Value-up Index),legacy_theme,높음
 019490,엑시큐어하이트론,KOSPI,통신·네트워크,업종:통신장비,,,,통신장비,0,,,industry_fallback,중간
 109070,주성코퍼레이션,KOSPI,통신·네트워크,통신장비,,,,해운사,1,통신장비,,legacy_theme,높음
 004430,송원산업,KOSPI,화학·정유,日 수출 규제(국산화 등),,,,화학,1,日 수출 규제(국산화 등),,legacy_theme,높음
